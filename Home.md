@@ -1,4 +1,4 @@
-# Node.js Seed Connector
+# Seed Connector
 
 [![npm](https://img.shields.io/npm/l/awilix.svg?maxAge=1000)](https://git.4all.com/quiq/poc/connector-seed/master/LICENSE.md)
 [![JavaScript Style Guide](https://img.shields.io/badge/code%20style-standard-brightgreen.svg)](http://standardjs.com/)
@@ -16,65 +16,34 @@ You could find more info about these projects bellow
 
 # Get Started
 
-- [Awilix](#node.js-seed-connector)
+- [Awilix](#seed-connector)
 - [Table of Contents](#get-started)
 - [Installation](#installation)
-- [Usage](#usage)
-- [Lifetime management](#lifetime-management)
-  - [Scoped lifetime](#scoped-lifetime)
-- [Injection modes](#injection-modes)
-- [Auto-loading modules](#auto-loading-modules)
-- [Per-module local injections](#per-module-local-injections)
-- [Inlining resolver options](#inlining-resolver-options)
-- [Disposing](#disposing)
-- [API](#api)
-  - [The `awilix` object](#the-awilix-object)
-  - [Resolver options](#resolver-options)
-  - [`createContainer()`](#createcontainer)
-  - [`asFunction()`](#asfunction)
   - [`asClass()`](#asclass)
-  - [`asValue()`](#asvalue)
-  - [`aliasTo()`](#aliasto)
-  - [`listModules()`](#listmodules)
-  - [`AwilixResolutionError`](#awilixresolutionerror)
-  - [The `AwilixContainer` object](#the-awilixcontainer-object)
-    - [`container.cradle`](#containercradle)
-    - [`container.registrations`](#containerregistrations)
-    - [`container.cache`](#containercache)
-    - [`container.options`](#containeroptions)
-    - [`container.resolve()`](#containerresolve)
-    - [`container.register()`](#containerregister)
-    - [`container.has()`](#containerhas)
-    - [`container.loadModules()`](#containerloadmodules)
-    - [`container.createScope()`](#containercreatescope)
-    - [`container.build()`](#containerbuild)
-    - [`container.dispose()`](#containerdispose)
-- [Universal Module (Browser Support)](#universal-module-browser-support)
-- [Contributing](#contributing)
-- [What's in a name?](#whats-in-a-name)
-- [Author](#author)
+- [Package](#tech)
+
+
+## Tech
+
+- [Node v10.13+](http://nodejs.org/)
+- [Express](https://npmjs.com/package/express)
+- [Helmet](https://www.npmjs.com/package/helmet)
+- [Awilix](https://www.npmjs.com/package/awilix)
+- [Joi](https://www.npmjs.com/package/joi)
+- [Morgan](https://www.npmjs.com/package/morgan)
+- [Nodemon](https://www.npmjs.com/package/nodemon)
+- [Mocha](https://www.npmjs.com/package/mocha)
+- [Chai](https://www.npmjs.com/package/chai)
+- [Istanbul](https://www.npmjs.com/package/istanbul) + [NYC](https://www.npmjs.com/package/nyc)
+- [ESLint](https://www.npmjs.com/package/eslint)
+
 
 # Installation
 
-Install with `npm`
-
-```
-npm install awilix --save
-```
-
-Or `yarn`
+Install with only `yarn`
 
 ```
 yarn add awilix
-```
-
-You can also use the [UMD](https://github.com/umdjs/umd) build from `unpkg`
-
-```html
-<script src="https://unpkg.com/awilix/lib/awilix.umd.js"/>
-<script>
-const container = Awilix.createContainer()
-</script>
 ```
 
 # Usage
